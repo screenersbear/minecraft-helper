@@ -14,5 +14,3 @@ test-results/
 # Kept on this Mac only: the build notes (family details) and Claude's local preview settings
 HANDOFF.md
 .claude/
-# The GitHub safety checks wait until the tests are written (Starky, 2026-11-14: skip the safety stuff for now)
-.github/workflows/

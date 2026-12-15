@@ -14,8 +14,9 @@ These rules apply to every change in this repo.
 
 After every finished change, commit and push `main` yourself, without asking (Starky, 2026-11-14). A push publishes the
 live app at https://screenersbear.github.io/minecraft-helper/ in about a minute: run `npm run build` first if the book,
-pictures or app files changed (it restamps sw.js), then check the live app. HANDOFF.md, .claude/ and .github/workflows/
-stay out of git.
+pictures or app files changed (it restamps sw.js), then check the live app. HANDOFF.md and .claude/ stay out of git.
+The GitHub safety checks (`.github/workflows/safety-checks.yml`) are on main since 2026-12-14, now that the tests
+are written; they run free on this public repo after every push to main.
 
 ## When Starky pastes a copied list
 
