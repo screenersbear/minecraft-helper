@@ -1,6 +1,6 @@
 // Service worker: keeps a copy of every file on the phone, so the guide opens without the internet.
 // tools/stamp-sw.mjs fills in the cache name and the file list (npm run build). Don't edit those two lines by hand.
-const CACHE_NAME = 'guide-1b908337aa';
+const CACHE_NAME = 'guide-66f8687d41';
 const FILES = ["./","app-new.js","app-old.js","data/addons/index.json","data/addons/the-bloop/pack.json","data/book.json","data/builds.json","data/challenges.json","data/guides.json","data/nicknames.json","data/tricks.json","fonts/monocraft-400.woff2","fonts/monocraft-700.woff2","images/build-blocks.png","images/dirt.png","images/icon-180.png","images/icon-192.png","images/icon-512.png","images/icon-maskable-512.png","images/items.png","index.html","manifest.webmanifest","styles/addons.css","styles/art-edit.css","styles/base.css","styles/builds.css","styles/buttons.css","styles/follow.css","styles/guide.css","styles/home.css","styles/lists.css","styles/make.css","styles/mine.css","styles/old-safari.css","styles/pages.css","styles/pixel.css","styles/shelf.css","styles/slots.css","styles/step-screen.css","styles/surprise.css","styles/tricks.css","styles/wide.css"];
 
 self.addEventListener('install', (event) => {
