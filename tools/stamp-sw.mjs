@@ -7,8 +7,9 @@ import { join, relative } from 'node:path';
 
 const app = fileURLToPath(new URL('..', import.meta.url));
 const FOLDERS = ['components', 'data', 'logic', 'pages', 'speech', 'styles', 'fonts', 'images'];
-const ROOT_FILES = ['index.html', 'app.js', 'app-old.js', 'manifest.webmanifest'];
-const KEEP = /\.(js|json|css|png|woff2)$/;
+const ROOT_FILES = ['index.html', 'app-new.js', 'app-old.js', 'manifest.webmanifest'];
+// The app's own .js files are left out: app-new.js and app-old.js already hold them.
+const KEEP = /\.(json|css|png|woff2)$/;
 
 function walk(folder) {
   return readdirSync(folder).flatMap((name) => {

@@ -128,6 +128,7 @@ export function writeAtlas(specs, outFile) {
       }
     }
   });
-  writeFileSync(outFile, PNG.sync.write(png, { colorType: 6 }));
+  // No row filter: pixel art packs to well under half the size that way, and every pixel stays the same.
+  writeFileSync(outFile, PNG.sync.write(png, { colorType: 6, filterType: 0, deflateStrategy: 0 }));
   return { width: png.width, height: png.height, columns: COLUMNS, cell: CELL };
 }
