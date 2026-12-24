@@ -7,6 +7,8 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     include: ['tests/unit/**/*.test.{js,mjs}'],
+    // The tests that read the whole book or a whole picture take over the usual 5 seconds under the mutation tests.
+    testTimeout: 60_000,
     reporters: process.env.CI ? ['default', 'github-actions'] : ['dot'],
     coverage: {
       provider: 'v8',

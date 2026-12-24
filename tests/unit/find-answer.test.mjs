@@ -67,7 +67,7 @@ describe('findAnswer with the real book', () => {
   it('a diamond from a diamond block: a guide is better than unpacking', () => expect(ask('how do I get a diamond').type).toBe('guide'));
   it('the real book finds every guide by its title', () => {
     for (const g of guides) expect(key(ask(g.title).target), g.title).toMatch(/^(guide|build|item|mob|where|place)/);
-  }, 60_000); // it reads the whole book: over 5 seconds under the mutation tests on GitHub
+  });
 });
 
 // A small book for the corners.
