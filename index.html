@@ -41,7 +41,8 @@
 <noscript><p class="loading">This guide needs JavaScript turned on.</p></noscript>
 <script>
 // Old Safari (iPads stuck on iOS 12) can't read the newest JavaScript, so it gets app-old.js: the same app, made
-// for it by tools/build-old-safari.mjs, plus styles/old-safari.css. Adding ?old-safari to the address tries it.
+// for it by tools/build-old-safari.mjs, plus styles/old-safari.css. Everything else gets app-new.js, the app as
+// one file, made by tools/build-new.mjs. Adding ?old-safari to the address tries it.
 (function () {
   var old = /[?&]old-safari/.test(location.search);
   try { new Function('var a = {}; return a?.b ?? 1'); } catch (e) { old = true; }
@@ -53,7 +54,7 @@
   }
   var script = document.createElement('script');
   if (!old) script.type = 'module';
-  script.src = old ? 'app-old.js' : 'app.js';
+  script.src = old ? 'app-old.js' : 'app-new.js';
   document.body.appendChild(script);
 })();
 </script>
